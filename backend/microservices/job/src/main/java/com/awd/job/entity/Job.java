@@ -24,7 +24,6 @@ public class Job {
     @Column(name = "`date`", nullable = false)
     private LocalDate date;
 
-    /** Owning side: many jobs belong to one category (job.category_id -> category.id). */
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "category_id", nullable = false)
     private Category category;
